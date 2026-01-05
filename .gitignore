@@ -1,0 +1,15 @@
+# Ignorer tous les fichiers CSV et PKL du dataset
+dataset/*.csv
+dataset/*.pkl
+
+# Ignorer fichiers temporaires Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.env
+*.ipynb_checkpoints/
+
+# Ignorer fichiers système
+.DS_Store
+Thumbs.db
